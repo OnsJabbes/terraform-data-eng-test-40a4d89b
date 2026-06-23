@@ -1,0 +1,5 @@
+aws_region          = "us-east-1"
+rds_db_name         = "appdb"
+rds_username        = "postgresadmin"
+rds_password        = "N3wP4ssw0rd!2026"
+rds_target_table    = "final_dataset"
